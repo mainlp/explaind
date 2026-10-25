@@ -1,6 +1,6 @@
 # Copy First, Translate Later
 
-ExPLAIND experiments for [Copy First, Translate Later: Interpreting Translation Dynamics in Multilingual Pretraining](https://arxiv.org/abs/2604.17633). These scripts decompose changes in word-level translation loss into contributions from training data and model parameters.
+ExPLAIND experiments for [Copy First, Translate Later: Interpreting Translation Dynamics in Multilingual Pretraining](https://aclanthology.org/2026.emnlp-main.2684/). These scripts decompose changes in word-level translation loss into contributions from training data and model parameters.
 
 Training and evaluation code lives in [mainlp/copy-first-translate-later](https://github.com/mainlp/copy-first-translate-later).
 
