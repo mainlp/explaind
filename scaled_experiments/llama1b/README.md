@@ -29,10 +29,9 @@ The linked directory must contain `src/model.py` with `build_model`, and the mod
 
 ## Data and checkpoints
 
-- **WLT:** Download [mainlp/word-level-translations](https://huggingface.co/datasets/mainlp/word-level-translations), including `query_set`, `example_pool`, and `word_alternatives`. Generate five-shot prompts using the companion evaluation code. The sampling scripts expect CSVs at `<wlt_root>/<src>_to/<src>_<tgt>.csv`, including repetition pairs, with `prompt`, `src_word`, `tgt_word`, and `valid_targets` columns.
-- **FLORES:** Script downloads `facebook/flores` (`all`, dev and devtest) automatically.
+- **WLT:** Download [mainlp/word-level-translations](https://huggingface.co/datasets/mainlp/word-level-translations).
 - **Checkpoints:** Download the required `step{N}` revisions from [mainlp/copy-first-translate-later](https://huggingface.co/mainlp/copy-first-translate-later). Store each under `checkpoint-0-{N}/`, including model, optimizer, and scheduler state.
-- **Training batches:** Supply update batches for each checkpoint as `<batch_root>/checkpoint-0-{N}/batch.pt`. Recover the documents from [FineWeb-HQ](https://huggingface.co/datasets/epfml/FineWeb-HQ) and [FineWeb2-HQ](https://huggingface.co/datasets/epfml/FineWeb2-HQ), using the released training manifests and the original tokenization and packing procedure. Alternatively, you can provide any other tokenized batch of the same dimension.
+- **Training batches:** Supply update batches for each checkpoint as `<batch_root>/checkpoint-0-{N}/batch.pt`. Alternatively, you can provide any other tokenized batch of the same dimension.
 
 ## Generate analysis batches
 
@@ -86,13 +85,25 @@ Use `--grouping type` or `--grouping depth` for other parameter groupings, and `
 If you use this code, the dataset, or the checkpoints, please cite (to be replaced by the ACL Anthology .bib once EMNLP Proceedings are out):
 
 ```
-@misc{koerner2026copyfirsttranslatelater,
-      title={Copy First, Translate Later: Interpreting Translation Dynamics in Multilingual Pretraining}, 
-      author={Felicia Körner and Maria Matveev and Florian Eichin and Gitta Kutyniok and Barbara Plank and Michael A. Hedderich},
-      year={2026},
-      eprint={2604.17633},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2604.17633}, 
+@inproceedings{korner-etal-2026-copy,
+    title = "Copy First, Translate Later: Interpreting Translation Dynamics in Multilingual Pretraining",
+    author = {K{\"o}rner, Felicia  and
+      Matveev, Maria  and
+      Eichin, Florian  and
+      Kutyniok, Gitta  and
+      Plank, Barbara  and
+      Hedderich, Michael A.},
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Jessy  and
+      Elliott, Desmond",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-main.2684/",
+    pages = "61018--61051",
+    ISBN = "979-8-89176-459-0",
 }
 ```
