@@ -1,0 +1,310 @@
+{
+    "batched_bad_sample1_single_tgt": [
+        {
+            "text": "他开始绘制草图，首先勾勒出轮廓，然后再着手描绘细节。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "Wir brauchen dieses Treibhaus, um unsere Ernten wachsen zu lassen.",
+            "lang_code": "de"
+        },
+        {
+            "text": "Das ist nicht die richtige Adresse, Sie müssen sich verwechselt haben.",
+            "lang_code": "de"
+        },
+        {
+            "text": "Their diagnosis confirmed that he was mentally ill, but physically remained unharmed.",
+            "lang_code": "en"
+        },
+        {
+            "text": "在两个适用相同原理的领域之间，可以进行类比。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "当冰开始裂缝时,她很快跑到岸边以避免掉入水中。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "夏天结束时，他们将游泳池中的水排干，以避免因水结冰而造成的损坏。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "Er sagte fälschlicherweise voraus, dass sie den Wettbewerb gewinnen würden.",
+            "lang_code": "de"
+        },
+        {
+            "text": "在做出决定后, 他们随后执行解决方案。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "收缩是指一种向内的运动，通常与将某物拉到一起或使其变短有关。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "As opposed to the sea, lakes and rivers are usually filled with freshwater.",
+            "lang_code": "en"
+        },
+        {
+            "text": "At the end of each summer, these birds migrate to warmer regions in the South to spend the winter.",
+            "lang_code": "en"
+        },
+        {
+            "text": "Da das Brot schon einige Tage alt war, kaute sie es sehr lange, bevor sie es schlucken konnte.",
+            "lang_code": "de"
+        },
+        {
+            "text": "Tödlich zu sein, bedeutet, die Fähigkeit zu haben zu sterben.",
+            "lang_code": "de"
+        },
+        {
+            "text": "They mutually agreed to settle the dispute outside of court.",
+            "lang_code": "en"
+        },
+        {
+            "text": "他将温度适度地调低，以避免烤焦蛋糕。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "Ich vermisse meinen Freund, seit er weggezogen ist.",
+            "lang_code": "de"
+        },
+        {
+            "text": "Ich werde sehr spät im Hotel ankommen.",
+            "lang_code": "de"
+        },
+        {
+            "text": "你应该检查她是否指的是这.",
+            "lang_code": "zh"
+        },
+        {
+            "text": "Wir hätten uns beinahe verpasst.",
+            "lang_code": "de"
+        },
+        {
+            "text": "A diameter bisects a circle.",
+            "lang_code": "en"
+        },
+        {
+            "text": "这些车辆在主街和铁路大道之间的交叉路口发生了碰撞。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "I care very deeply about this issue.",
+            "lang_code": "en"
+        },
+        {
+            "text": "Shes just barely hanging on.",
+            "lang_code": "en"
+        },
+        {
+            "text": "Er legte die Blumen sanft auf das Grab.",
+            "lang_code": "de"
+        }
+    ],
+    "batched_bad_sample2_clozes_parallel": [
+        {
+            "text": "Wir müssen diese Erklärung mehr spezifizieren, sonst werden sie nicht verstehen, worüber wir sprechen. We need to specify this explanation more or they will not understand what we talk about.",
+            "lang_code": "en"
+        },
+        {
+            "text": "Sie stand fest auf ihrem Brett und surfte weiter auf der Welle, bis sie ausrollte. 她稳稳地站在冲浪板上，持续冲浪，直到海浪逐渐平息。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "你的咳嗽是由一种特别具有攻击性的呼吸疾病引起的。 Your coughing is caused by a particularly aggressive respiratory disease.",
+            "lang_code": "en"
+        },
+        {
+            "text": "I am terribly sorry. 我实在是非常抱歉 I am terribly sorry.",
+            "lang_code": "zh"
+        },
+        {
+            "text": "Nach diesem jüngsten Skandal sollte der Präsident wirklich seinen Rücktritt einreichen. After this latest scandal, the president should really hand in his resignation.",
+            "lang_code": "en"
+        },
+        {
+            "text": "Anstatt das Brot als Ganzes zu verpacken, schnitt er es auf, bevor er es in die Tüte legte. 他没有将整条面包直接装入包装袋，而是先将面包切片，然后再装入袋中。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "Es war so laut im Bahnhof, daß er schreien musste, damit sie ihn hörte. It was so loud in the station that he had to shout for her to hear him.",
+            "lang_code": "en"
+        },
+        {
+            "text": "I was terrified when they broke the news that a tiger had escaped from the zoo nearby. 我被惊吓了 当他们发布消息 说一只老虎逃离附近动物园",
+            "lang_code": "zh"
+        },
+        {
+            "text": "考虑到他们的侵略程度,他们只能被形容为恶毒。 Considering their level of aggressiveness, they can only be described as vicious.",
+            "lang_code": "en"
+        },
+        {
+            "text": "Diese Frucht ist reif, sie ist bereit zu essen! This fruit is ripe, it is ready to eat!",
+            "lang_code": "en"
+        },
+        {
+            "text": "Sie waren von dieser Anschuldigung aufrichtig verletzt. 他们对这项指控感到由衷的难过。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "Du musstest große Restraint zeigen, um dein Versprechen in dieser Situation nicht zu brechen. 你必须表现出极大的克制 才能在那种情况下不违背你的诺言",
+            "lang_code": "zh"
+        },
+        {
+            "text": "Wir verwenden Pestizide, um unsere Nutzpflanzen vor Insekten, Krankheitserregern oder anderen Bedrohungen zu schützen. We use pesticides to protect our crops from insects, pathogens, or other threats.",
+            "lang_code": "en"
+        },
+        {
+            "text": "最近，收入一直在下降，因此我们正在缩减业务规模。 Revenues have been decreasing recently, so we are scaling down our operations.",
+            "lang_code": "en"
+        },
+        {
+            "text": "Nach einer Woche, in der du nicht von dir gehört hast, warst du vermutet tot. 在一周没听到你的消息之后 你被推定死了",
+            "lang_code": "zh"
+        },
+        {
+            "text": "Er trat sanft um niemanden zu wecken. 他小心翼翼地、轻手轻脚地走着，以免吵醒任何人。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "Er verkaufte seine Seele an den Teufel. 他把自己的灵魂卖给了魔鬼。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "您对屏幕使用时间问题的担忧是合理的。 Your concern about screentime is valid.",
+            "lang_code": "en"
+        },
+        {
+            "text": "Wir werden einen Weg finden, es irgendwie zu erledigen. We will find a way to get it done somehow.",
+            "lang_code": "en"
+        },
+        {
+            "text": "Heute nehme ich die Treppe statt des Aufzugs. Im taking the stairs instead of the elevator today.",
+            "lang_code": "en"
+        },
+        {
+            "text": "Dieser Vogel kann nicht fliegen, sein Flügel ist gebrochen. This bird cant fly, its wing is broken.",
+            "lang_code": "en"
+        },
+        {
+            "text": "Hühnersuppe ist ein Mittel gegen Krankheit. 鸡肉汤是一种治疗疾病的良药。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "Sie bläst ihre Nase mit einem Gewebe. She blows her nose with a tissue.",
+            "lang_code": "en"
+        },
+        {
+            "text": "Die Familie erlitt einen unerwarteten Verlust. The family suffered an unexpected loss.",
+            "lang_code": "en"
+        },
+        {
+            "text": "Sie verloren Zehntausende von Dollar. They lost tens of thousands of dollars.",
+            "lang_code": "en"
+        }
+    ],
+    "batched_control_single_single_src": [
+        {
+            "text": "这部法律管理这个国家的繁忙的税收。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "We were a bit too optimistic when we said we would make it until the deadline.",
+            "lang_code": "en"
+        },
+        {
+            "text": "由于他们的父母不赞成，他们偷偷地互相写情书。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "Wir stapeln diese Ziegel übereinander und verwenden Mörtel, um diese Wand zu bauen.",
+            "lang_code": "de"
+        },
+        {
+            "text": "这个过山车真是太刺激了。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "The company is adopting a new strategy to increase the earnings next quarter.",
+            "lang_code": "en"
+        },
+        {
+            "text": "Sie forderten zusätzlich fünf Millionen Dollar.",
+            "lang_code": "de"
+        },
+        {
+            "text": "Die Durchführbarkeit des Projekts wurde als gering eingeschätzt, da die Kosten zu hoch waren.",
+            "lang_code": "de"
+        },
+        {
+            "text": "在一次对话中，如果你没有理解对方话语的正确含义，那就说明你误解了对方。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "Revive bedeutet, einen Toten wieder zum Leben zu erwecken oder eine Aktivität von etwas wiederherzustellen.",
+            "lang_code": "de"
+        },
+        {
+            "text": "雨后, 这面变得很滑.",
+            "lang_code": "zh"
+        },
+        {
+            "text": "Sie rannten so schnell sie konnten und entkamen dem Feuer nur knapp.",
+            "lang_code": "de"
+        },
+        {
+            "text": "浴室是指人们用来淋浴和洗澡的房间。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "The bakery is enjoying increased sales during the holidays.",
+            "lang_code": "en"
+        },
+        {
+            "text": "我需要维护我的车,否则它会恶化.",
+            "lang_code": "zh"
+        }
+    ],
+    "batched_control_parallel_clozes_parallel": [
+        {
+            "text": "Der Rettungssanitäter leistet medizinische Hilfe. 护理人员正在提供医疗援助。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "流感让她感到非常不舒服。 The flu made her very sick.",
+            "lang_code": "en"
+        },
+        {
+            "text": "There was much fuss around the new rules. 关于新规则,人们大惊小怪的大惊小怪。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "I specifically asked her, and not someone else. 我特别问她,而不是别人.",
+            "lang_code": "zh"
+        },
+        {
+            "text": "Mein Herz schlägt hart in meiner Brust. My heart is beating hard in my chest.",
+            "lang_code": "en"
+        },
+        {
+            "text": "As a lawyer, Id advise you to stay silent. 作为一名律师，我会建议你保持沉默。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "Die Universität implementiert neue Sicherheitsmaßnahmen. The university is implementing new safety measures.",
+            "lang_code": "en"
+        },
+        {
+            "text": "Der Tag endete leider, als sie ihre Brieftasche verlor. 这一天以一种不幸的方式结束，她把钱包弄丢了。",
+            "lang_code": "zh"
+        },
+        {
+            "text": "Die Erde dreht sich um ihre Achse. The earth rotates on its axis.",
+            "lang_code": "en"
+        },
+        {
+            "text": "Sie schätzte die Details am Kleid. She appreciated the detailing on the dress.",
+            "lang_code": "en"
+        }
+    ]
+}

@@ -223,7 +223,7 @@ def get_parallel_batch(num_per_setting,
             
     return all_batches, used_flores_indices
 
-def get_wlt_entities_and_prompts(langs, path="/nfs/mainlp01/explainables-project/fkoerner/explainables-eval/data/word_level_translations/"):
+def get_wlt_entities_and_prompts(langs, path="results/word_level_translations/"):
     df = None
     batches_pairs = []
     for lang in langs:

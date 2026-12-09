@@ -38,7 +38,7 @@ def get_parser():
                         required=False, 
                         default="results/translation_data_sampling/")
     parser.add_argument("--recovered_batches_path", type=str,
-                        default="", help="Path to recovered batches if any.")
+                        default="results/recovered_batches", help="Path to recovered batches if any.")
     parser.add_argument("--split_langs_train", action='store_true',
                         help="Whether to split training instances by language.")
     parser.add_argument("--debug", action='store_true',

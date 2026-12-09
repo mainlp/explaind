@@ -32,7 +32,7 @@ The linked directory must contain `src/model.py` with `build_model`, and the mod
 - **WLT:** Download [mainlp/word-level-translations](https://huggingface.co/datasets/mainlp/word-level-translations), including `query_set`, `example_pool`, and `word_alternatives`. Generate five-shot prompts using the companion evaluation code. The sampling scripts expect CSVs at `<wlt_root>/<src>_to/<src>_<tgt>.csv`, including repetition pairs, with `prompt`, `src_word`, `tgt_word`, and `valid_targets` columns.
 - **FLORES:** Script downloads `facebook/flores` (`all`, dev and devtest) automatically.
 - **Checkpoints:** Download the required `step{N}` revisions from [mainlp/copy-first-translate-later](https://huggingface.co/mainlp/copy-first-translate-later). Store each under `checkpoint-0-{N}/`, including model, optimizer, and scheduler state.
-- **Training batches:** Supply update batches for each checkpoint as `<batch_root>/checkpoint-0-{N}/batch.pt`. Recover the documents from [FineWeb-HQ](https://huggingface.co/datasets/epfml/FineWeb-HQ) and [FineWeb2-HQ](https://huggingface.co/datasets/epfml/FineWeb2-HQ), using the released training manifests and the original tokenization and packing procedure. Alternatively, you can provide any other tokenized batch of the same dimension.
+- **Training batches:** Supply update batches for each checkpoint as `<batch_root>/checkpoint-0-{N}/batch.pt`. You can find the recovered batches on huggingface at [floinabox/copy_first_recovered_explaind_batches](https://huggingface.co/datasets/floinabox/copy_first_recovered_explaind_batches). Download them and put them into `results/recovered_batches`.
 
 ## Generate analysis batches
 
